@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Crypto Mobile App",
+    "slug": "crypto-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F1419"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cryptoapp.mobile"
+    },
+    "android": {
+      "package": "com.cryptoapp.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "55fd4d77-9eea-4f4d-9f9b-d3c3cff58df4"
+      }
+    }
+  }
+}
